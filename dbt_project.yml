@@ -27,3 +27,6 @@ models:
     
     marts:
       +materialized: table
+    
+    marts:
+      +materialized: ephemeral
